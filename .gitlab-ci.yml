@@ -8,8 +8,6 @@ variables:
 default:
   image: ghcr.io/pandablocks/pandablocks-ci-container:latest
   tags:
-    - rhel7
-    - rhel7-k8s
     - controls
   before_script:
     - cp CONFIG.example CONFIG
